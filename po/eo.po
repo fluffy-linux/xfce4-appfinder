@@ -1,286 +1,477 @@
-# Esperanto translations for xfce4-appfinder package.
-# Copyright (C) 2004-2006 Eduard Roccatello.
-# This file is distributed under the same license as the xfce4-appfinder package.
-# Jarbas Araujo Jr. <jarbasaraujojr@yahoo.com.br>, 2006.
-# Sylvain Vedrenne <gnu_sylvain@xfce.org>, 2006.
-#
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce4-appfinder.master package.
+# 
+# Translators:
+# Jarbas Araujo Jr. <jarbasaraujojr@yahoo.com.br>, 2006
+# Sylvain Vedrenne <gnu_sylvain@xfce.org>, 2006
 msgid ""
 msgstr ""
-"Project-Id-Version: xfce4-appfinder 4.4.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-09-21 20:43+0200\n"
-"PO-Revision-Date: 2006-09-08 21:52+0200\n"
-"Last-Translator: Jarbas Araujo Jr. <jarbasaraujojr@yahoo.com.br>\n"
-"Language-Team: Debian-l10n-esperanto <debian-l10n-esperanto@lists.debian."
-"org>\n"
-"Language: \n"
+"Project-Id-Version: Xfce4-appfinder\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-03-04 00:54+0100\n"
+"PO-Revision-Date: 2013-07-02 20:40+0000\n"
+"Last-Translator: Sylvain Vedrenne <gnu_sylvain@xfce.org>, 2006\n"
+"Language-Team: Esperanto (http://app.transifex.com/xfce/xfce4-appfinder/language/eo/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Language: eo\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../src/appfinder-category-model.c:108
-#, fuzzy
+#. close all windows and quit
+#: src/appfinder-gdbus.c:95
+msgid "Forced to quit"
+msgstr "Devige ĉesigita"
+
+#: src/appfinder-actions.c:158
+msgid "Open URI"
+msgstr "Malfermi URI-on"
+
+#: src/appfinder-actions.c:164
+msgid "Terminal command"
+msgstr "Terminala komando"
+
+#: src/appfinder-actions.c:170
+msgid "Wikipedia search"
+msgstr "Serĉo en Vikipedio"
+
+#: src/appfinder-actions.c:176
+msgid "Man page"
+msgstr "Manlibra paĝo"
+
+#: src/appfinder-actions.c:182
+msgid "Open in file manager"
+msgstr "Malfermi en dosiermastrumilo"
+
+#: src/appfinder-category-model.c:153
 msgid "All Applications"
-msgstr "Aplikaĵserĉilo por Xfce 4"
+msgstr "Ĉiuj aplikaĵoj"
 
-#: ../src/appfinder-model.c:422
+#: src/appfinder-model.c:704 src/appfinder-preferences.glade:647
 msgid "Name"
-msgstr ""
+msgstr "Nomo"
 
-#: ../src/appfinder-model.c:423
+#: src/appfinder-model.c:705
+msgid "Comment"
+msgstr "Komento"
+
+#: src/appfinder-model.c:706
 msgid "Command"
-msgstr ""
+msgstr "Komando"
 
-#: ../src/appfinder-model.c:424
+#: src/appfinder-model.c:707
 msgid "Categories"
 msgstr "Kategorioj"
 
-#: ../src/appfinder-model.c:425
-#, fuzzy
+#: src/appfinder-model.c:708
 msgid "Filename"
-msgstr "Dosieradministrilo"
+msgstr "Dosiernomo"
 
-#: ../src/appfinder-model.c:1317
-#, fuzzy
-msgid "Application has no command"
-msgstr "Aplikaĵserĉilo por Xfce 4"
+#: src/appfinder-model.c:2693
+msgid "Application or action has no command"
+msgstr "Aplikaĵo aŭ ago ne havas komandon"
 
-#: ../src/appfinder-model.c:1634
+#: src/appfinder-model.c:3210
 msgid "Commands History"
-msgstr ""
+msgstr "Historio de komandoj"
 
-#: ../src/appfinder-preferences.c:175
+#: src/appfinder-model.c:3234
+msgid "Favorites"
+msgstr "Plej ŝatataj"
+
+#: src/appfinder-preferences.c:315 src/appfinder-preferences.c:336
 msgid "C_lear"
-msgstr ""
+msgstr "_Vakigi"
 
-#: ../src/appfinder-preferences.c:176
+#: src/appfinder-preferences.c:316
 msgid "This will permanently clear the custom command history."
-msgstr ""
+msgstr "Tio porĉiame vakigos la historion de propraj komandoj."
 
-#: ../src/appfinder-preferences.c:177
+#: src/appfinder-preferences.c:317
 msgid "Are you sure you want to clear the command history?"
-msgstr ""
+msgstr "Ĉu vi certe volas vakigi la historion de komandoj?"
 
-#: ../src/appfinder-preferences.c:287
+#: src/appfinder-preferences.c:337
+msgid "This will permanently clear the recent items history."
+msgstr "Tio porĉiame vakigos la historion de lastatempaj eroj."
+
+#: src/appfinder-preferences.c:338
+msgid "Are you sure you want to clear the recent items history?"
+msgstr "Ĉu vi certe volas vakigi la historion de lastatempaj eroj?"
+
+#: src/appfinder-preferences.c:450
+msgid "_Delete"
+msgstr "_Forigi"
+
+#: src/appfinder-preferences.c:451
 msgid "The custom action will be deleted permanently."
-msgstr ""
+msgstr "La difinebla ago estos porĉiame forigita."
 
-#: ../src/appfinder-preferences.c:288
+#: src/appfinder-preferences.c:452
 #, c-format
-msgid "Are you sure you want to delete pattern \"%s\"?"
-msgstr ""
+msgid "Are you sure you want to delete action \"%s\"?"
+msgstr "Ĉu vi certe volas forigi la agon \"%s\"?"
 
-#: ../src/appfinder-window.c:183 ../src/main.c:344
-#: ../src/appfinder-preferences.glade.h:3
-#: ../data/xfce4-appfinder.desktop.in.h:1
-#, fuzzy
+#: src/appfinder-window.c:247 src/appfinder-preferences.glade:81
+#: data/xfce4-appfinder.desktop.in:10
+#: data/org.xfce.xfce4-appfinder.appdata.xml.in:8
 msgid "Application Finder"
-msgstr "Aplikaĵserĉilo por Xfce 4"
+msgstr "Aplikaĵo-serĉilo"
 
-#: ../src/appfinder-window.c:224
+#: src/appfinder-window.c:300
 msgid "Toggle view mode"
-msgstr ""
+msgstr "Baskuligi vidoreĝimon"
 
-#: ../src/main.c:70
+#: src/appfinder-window.c:381
+msgid "_Preferences"
+msgstr "_Agordoj"
+
+#: src/appfinder-window.c:392 src/appfinder-window.c:1287
+msgid "La_unch"
+msgstr "_Lanĉi"
+
+#: src/appfinder-window.c:1025
+msgid "Failed to launch desktop item editor"
+msgstr "Ne sukcesis lanĉi la redaktilon de labortablaj eroj"
+
+#: src/appfinder-window.c:1050
+msgid "Confirm"
+msgstr "Konfirmi"
+
+#: src/appfinder-window.c:1051
+msgid ""
+"This will permanently remove the custom desktop file from your home "
+"directory."
+msgstr "Tio porĉiame forigos la propran labortablan dosieron el via hejma dosierujo."
+
+#: src/appfinder-window.c:1052
+#, c-format
+msgid "Are you sure you want to revert \"%s\"?"
+msgstr "Ĉu vi certe volas restaŭri \"%s\"?"
+
+#: src/appfinder-window.c:1062
+msgid "Failed to remove desktop file"
+msgstr "Ne sukcesis forigi la labortablan dosieron"
+
+#. I18N: the first %s will be replace with users' applications directory, the
+#. * second with Hidden=true
+#: src/appfinder-window.c:1095
+#, c-format
+msgid ""
+"To unhide the item you have to manually remove the desktop file from \"%s\" "
+"or open the file in the same directory and remove the line \"%s\"."
+msgstr "Por malkaŝi la eron, vi devas permane forigi la labortablan dosieron el \"%s\" aŭ malfermi la dosieron en la sama dosierujo kaj forigi la linion \"%s\"."
+
+#: src/appfinder-window.c:1100 src/appfinder-window.c:1333
+msgid "_Hide"
+msgstr "_Kaŝi"
+
+#: src/appfinder-window.c:1101
+#, c-format
+msgid "Are you sure you want to hide \"%s\"?"
+msgstr "Ĉu vi certe volas kaŝi \"%s\"?"
+
+#: src/appfinder-window.c:1269
+msgid "Remove From Favorites"
+msgstr "Forigi el plej ŝatataj"
+
+#: src/appfinder-window.c:1269
+msgid "Add to Favorites"
+msgstr "Aldoni al plej ŝatataj"
+
+#: src/appfinder-window.c:1301
+msgid "_Edit"
+msgstr "_Redakti"
+
+#: src/appfinder-window.c:1318
+msgid "_Revert"
+msgstr "Re_staŭri"
+
+#: src/main.c:65
 msgid "Start in collapsed mode"
-msgstr ""
+msgstr "Lanĉi en maletendita reĝimo"
 
-#: ../src/main.c:71
-#, fuzzy
+#: src/main.c:66
 msgid "Print version information and exit"
-msgstr "Pliaj Informoj..."
+msgstr "Presi informojn pri versio kaj halti"
 
-#: ../src/main.c:72
+#: src/main.c:67
 msgid "Replace the existing service"
-msgstr ""
+msgstr "Anstataŭigi la ekzistantan servon"
 
-#: ../src/main.c:73
+#: src/main.c:68
 msgid "Quit all instances"
-msgstr ""
+msgstr "Ĉesigi ĉiujn aperojn"
 
-#: ../src/main.c:74
+#: src/main.c:69
 msgid "Do not try to use or become a D-Bus service"
-msgstr ""
+msgstr "Ne provi uzi aŭ iĝi D-Bus-servo"
 
-#. close all windows and quit
-#: ../src/main.c:159
-msgid "Forced to quit"
-msgstr ""
+#: src/main.c:70
+msgid "Toggle window visibility of background service"
+msgstr "Baskuligi videblecon de la fenestro de la fona servo"
 
-#: ../src/main.c:346
-msgid "Unable to daemonize the process"
-msgstr ""
+#: src/main.c:71
+msgid "Run in daemon mode"
+msgstr "Lanĉi dajmonmode"
 
-#: ../src/main.c:418
+#: src/main.c:243
 #, c-format
 msgid "Type \"%s --help\" for usage."
-msgstr ""
+msgstr "Tajpu \"%s --help\" por vidi la uzadon."
 
-#: ../src/main.c:429
+#: src/main.c:254
 msgid "The Xfce development team. All rights reserved."
-msgstr ""
+msgstr "La programada skipo de Xfce. Ĉiuj rajtoj rezervitaj."
 
-#: ../src/main.c:430
+#: src/main.c:255
 #, c-format
 msgid "Please report bugs to <%s>."
-msgstr ""
+msgstr "Bonvolu raporti cimojn al <%s>."
 
-#: ../src/appfinder-preferences.glade.h:1
-msgid "Add a new custom action."
-msgstr ""
+#: src/appfinder-preferences.glade:13
+msgid "Prefix"
+msgstr "Prefikso"
 
-#: ../src/appfinder-preferences.glade.h:2
+#: src/appfinder-preferences.glade:16
+msgid "Regular Expression"
+msgstr "Regula esprimo"
+
+#: src/appfinder-preferences.glade:37
+msgid "Very Small"
+msgstr "Etega"
+
+#: src/appfinder-preferences.glade:40
+msgid "Smaller"
+msgstr "Pli eta"
+
+#: src/appfinder-preferences.glade:43
+msgid "Small"
+msgstr "Eta"
+
+#: src/appfinder-preferences.glade:46
+msgid "Normal"
+msgstr "Normala"
+
+#: src/appfinder-preferences.glade:49
+msgid "Large"
+msgstr "Granda"
+
+#: src/appfinder-preferences.glade:52
+msgid "Larger"
+msgstr "Pli granda"
+
+#: src/appfinder-preferences.glade:55
+msgid "Very Large"
+msgstr "Tre Granda"
+
+#: src/appfinder-preferences.glade:98
+msgid "_Close"
+msgstr "_Fermu"
+
+#: src/appfinder-preferences.glade:114
+msgid "_Help"
+msgstr "_Helpo"
+
+#: src/appfinder-preferences.glade:167
+msgid "Remember last _selected category"
+msgstr "Memori la laste _elektitan kategorion"
+
+#: src/appfinder-preferences.glade:183
 msgid "Always c_enter the window"
-msgstr ""
+msgstr "Ĉiam _centrigi la fenestron"
 
-#: ../src/appfinder-preferences.glade.h:4
-msgid "Behaviour"
-msgstr ""
-
-#: ../src/appfinder-preferences.glade.h:5
-msgid "C_lear Custom Command History"
-msgstr ""
-
-#: ../src/appfinder-preferences.glade.h:6
+#: src/appfinder-preferences.glade:188
 msgid "Center the window on startup."
-msgstr ""
+msgstr "Centrigi la fenestron ĉe lanĉo."
 
-#: ../src/appfinder-preferences.glade.h:7
-msgid "Co_mmand:"
-msgstr ""
+#: src/appfinder-preferences.glade:201
+msgid "Close window when _focus is lost"
+msgstr "Fermi la fenestron kiam ĝi perdas la fo_kuson"
 
-#: ../src/appfinder-preferences.glade.h:8
-msgid "Custom _Actions"
-msgstr ""
+#: src/appfinder-preferences.glade:206
+msgid "When the focus is lost to another window, appfinder should be closed."
+msgstr "Kiam la fokuso transiras al alia fenestro, la aplikaĵo-serĉilo fermiĝos."
 
-#: ../src/appfinder-preferences.glade.h:9
+#: src/appfinder-preferences.glade:219
+msgid "Keep running _instance in the background"
+msgstr "Teni rulantan _aperon fone"
+
+#: src/appfinder-preferences.glade:224
+msgid ""
+"Instead of quitting the application when the last window is closed, keep a "
+"running instance to speed up opening new windows. You might want to disable "
+"this to reduce memory usage."
+msgstr "Anstataŭ ĉesigi la aplikaĵon kiam la lasta fenestro fermiĝas, teni rulantan aperon por rapidigi la malfermon de novaj fenestroj. Eble vi volos malŝalti tion por malpliigi la uzon de memoro."
+
+#: src/appfinder-preferences.glade:237
+msgid "Single window"
+msgstr "Unuopa fenestro"
+
+#: src/appfinder-preferences.glade:242
+msgid ""
+"When an instance is running in the background, only open one window at a "
+"time."
+msgstr "Kiam apero rulas fone, malfermi nur unu fenestron samtempe."
+
+#: src/appfinder-preferences.glade:255
+msgid "Sort recently used items first"
+msgstr "Unue ordigi lastatempe uzitajn erojn"
+
+#: src/appfinder-preferences.glade:260
+msgid ""
+"Order items, such that items that are most recently used are always on the "
+"top."
+msgstr "Ordigi erojn tiel, ke la plej lastatempe uzitaj eroj ĉiam estu supre."
+
+#: src/appfinder-preferences.glade:272
+msgid "Single-click selects and launches items"
+msgstr "Unuopa klako elektas kaj lanĉas erojn"
+
+#: src/appfinder-preferences.glade:277
+msgid "Items are selected and launched with only a single-click."
+msgstr "Eroj estas elektataj kaj lanĉataj per nur unu klako."
+
+#: src/appfinder-preferences.glade:295
+msgid "Behaviour"
+msgstr "Konduto"
+
+#: src/appfinder-preferences.glade:330
+msgid "_View items as icons"
+msgstr "_Vidigi erojn kiel bildsimbolojn"
+
+#: src/appfinder-preferences.glade:345
+msgid "Text besi_de icons"
+msgstr "Teksto _apud bildsimboloj"
+
+#: src/appfinder-preferences.glade:363
+msgid "Ite_m icon size:"
+msgstr "Grando de bildsimboloj de _eroj:"
+
+#: src/appfinder-preferences.glade:377
+msgid "Hide category pane"
+msgstr "Kaŝi la kategorian panelon"
+
+#: src/appfinder-preferences.glade:382
+msgid "Hide category panel and show all applications."
+msgstr "Kaŝi la kategorian panelon kaj montri ĉiujn aplikaĵojn."
+
+#: src/appfinder-preferences.glade:399
+msgid "Categ_ory icon size:"
+msgstr "Grando de bildsimboloj de _kategorioj:"
+
+#: src/appfinder-preferences.glade:453
+msgid "Hide window decorations"
+msgstr "Kaŝi fenestrajn ornamaĵojn"
+
+#: src/appfinder-preferences.glade:458
+msgid "Hide window decorations such as title bar and borders."
+msgstr "Kaŝi fenestrajn ornamaĵojn kiel titolan breton kaj borderojn."
+
+#: src/appfinder-preferences.glade:473
+msgid "Show generic application _names"
+msgstr "Montri ĝeneralajn _nomojn de aplikaĵoj"
+
+#: src/appfinder-preferences.glade:497
+msgid "Appearance"
+msgstr "Aspekto"
+
+#: src/appfinder-preferences.glade:527
+msgid "C_lear Custom Command History"
+msgstr "_Vakigi la historion de propraj komandoj"
+
+#: src/appfinder-preferences.glade:539
+msgid "Clear _Recently Used Items History"
+msgstr "Vakigi la historion de _lastatempe uzitaj eroj"
+
+#: src/appfinder-preferences.glade:555
 msgid "History"
-msgstr ""
+msgstr "Historio"
 
-#: ../src/appfinder-preferences.glade.h:11
-#, no-c-format
+#: src/appfinder-preferences.glade:574
+msgid "_General"
+msgstr "Ĝene_rala"
+
+#: src/appfinder-preferences.glade:598
+msgid "Custom actions are only available in collapsed mode."
+msgstr "Difineblaj agoj disponeblas nur en maletendita reĝimo."
+
+#: src/appfinder-preferences.glade:659
+msgid "Pattern"
+msgstr "Ŝablono"
+
+#: src/appfinder-preferences.glade:695
+msgid "Add a new custom action."
+msgstr "Aldonu novan defineblan agon."
+
+#: src/appfinder-preferences.glade:716
+msgid "Remove the currently selected action."
+msgstr "Forigi la nune elektitan agon."
+
+#: src/appfinder-preferences.glade:774
+#, c-format
 msgid ""
 "If the type is set to prefix, %s will be replaced with the string after the "
 "pattern, %S with the complete entry text. For regular expressions you can "
 "use \\0 and \\<num>."
-msgstr ""
+msgstr "Se la tipo estas agordita al prefikso, %s estos anstataŭigita per la signoĉeno post la ŝablono, %S per la kompleta enigita teksto. Por regulaj esprimoj vi povas uzi \\0 kaj \\<num>."
 
-#: ../src/appfinder-preferences.glade.h:12
+#: src/appfinder-preferences.glade:805
+msgid "_Name:"
+msgstr "_Nomo:"
+
+#: src/appfinder-preferences.glade:818
+msgid "Co_mmand:"
+msgstr "Ko_mando:"
+
+#: src/appfinder-preferences.glade:833
 msgid "Patte_rn:"
-msgstr ""
+msgstr "Ŝa_blono:"
 
-#: ../src/appfinder-preferences.glade.h:13
-msgid "Pattern"
-msgstr ""
-
-#: ../src/appfinder-preferences.glade.h:14
-msgid "Prefix"
-msgstr ""
-
-#: ../src/appfinder-preferences.glade.h:15
-msgid "Regular Expression"
-msgstr ""
-
-#: ../src/appfinder-preferences.glade.h:16
-msgid "Remember last _selected category"
-msgstr ""
-
-#: ../src/appfinder-preferences.glade.h:17
-msgid "Remove the currently selected action."
-msgstr ""
-
-#: ../src/appfinder-preferences.glade.h:18
-msgid "_General"
-msgstr ""
-
-#: ../src/appfinder-preferences.glade.h:19
+#: src/appfinder-preferences.glade:848
 msgid "_Type:"
-msgstr ""
+msgstr "_Tipo:"
 
-#: ../data/xfce4-appfinder.desktop.in.h:2
+#: src/appfinder-preferences.glade:860
+msgid "_Save match in command history"
+msgstr "_Konservi la kongruon en la historio de komandoj"
+
+#: src/appfinder-preferences.glade:914
+msgid "Custom _Actions"
+msgstr "_Difineblaj agoj"
+
+#: data/xfce4-appfinder.desktop.in:11
 msgid "Find and launch applications installed on your system"
-msgstr ""
+msgstr "Trovi kaj lanĉi aplikaĵojn instalitajn en via sistemo"
 
-#: ../data/xfce4-run.desktop.in.h:1
-#, fuzzy
+#: data/xfce4-appfinder.desktop.in:12
+msgid "program;applications;bookmarks;"
+msgstr "programo;aplikaĵoj;legosignoj;program;applications;bookmarks;"
+
+#: data/xfce4-run.desktop.in:11
 msgid "Run Program..."
-msgstr "Ekzekuti programon"
+msgstr "Lanĉi programon…"
 
-#: ../data/xfce4-run.desktop.in.h:2
-#, fuzzy
-msgid "Run a program"
-msgstr "Ekzekuti programon"
+#: data/xfce4-run.desktop.in:12
+msgid "Enter a command you want to launch"
+msgstr "Entajpu komandon, kiun vi volas lanĉi"
 
-#, fuzzy
-#~ msgid "Search"
-#~ msgstr "<b>Serĉu:</b>"
+#: data/xfce4-run.desktop.in:13
+msgid ""
+"run;command;application;program;finder;search;launcher;everything;spotlight;sherlock;applesearch;unity"
+" dash;krunner;synapse;ulauncher;launchy;gnome "
+"do;pie;apwal;recoll;alfred;quicksilver;tracker;beagle;kupfer;"
+msgstr "lanĉi;komando;aplikaĵo;programo;serĉilo;serĉi;lanĉilo;ĉio;run;command;application;program;finder;search;launcher;everything;spotlight;sherlock;applesearch;unity dash;krunner;synapse;ulauncher;launchy;gnome do;pie;apwal;recoll;alfred;quicksilver;tracker;beagle;kupfer;"
 
-#~ msgid "All"
-#~ msgstr "Ĉiuj"
+#: data/org.xfce.xfce4-appfinder.appdata.xml.in:9
+msgid "Application to quickly run applications and commands"
+msgstr "Aplikaĵo por rapide lanĉi aplikaĵojn kaj komandojn"
 
-#, fuzzy
-#~ msgid "Failed to execute command \"%s\"."
-#~ msgstr "Ne eblas ekzekuti la elektitan aplikaĵon"
-
-#, fuzzy
-#~ msgid "<b>Categories:</b> %s"
-#~ msgstr "<b>Kategorioj</b>"
-
-#, fuzzy
-#~ msgid "<b>Command:</b> %s"
-#~ msgstr "<b>Komando</b>"
-
-#~ msgid "Xfce 4 Appfinder"
-#~ msgstr "Xfce 4 Apserĉilo"
-
-#~ msgid "<b>Name</b>"
-#~ msgstr "<b>Nomo</b>"
-
-#~ msgid "N/A"
-#~ msgstr "N/A"
-
-#~ msgid "<b>Comment</b>"
-#~ msgstr "<b>Komento</b>"
-
-#~ msgid "Show Categories"
-#~ msgstr "Montru Kategorioj"
-
-#~ msgid "Core"
-#~ msgstr "Bazo"
-
-#~ msgid "Development"
-#~ msgstr "Programado"
-
-#~ msgid "Office"
-#~ msgstr "Oficejo"
-
-#~ msgid "Graphics"
-#~ msgstr "Grafikoj"
-
-#~ msgid "Network"
-#~ msgstr "Reto"
-
-#~ msgid "AudioVideo"
-#~ msgstr "Sono-Video"
-
-#~ msgid "Game"
-#~ msgstr "Amuzaĵo"
-
-#~ msgid "Education"
-#~ msgstr "Eduko"
-
-#~ msgid "System"
-#~ msgstr "Sistemo"
-
-#~ msgid "Utility"
-#~ msgstr "Utilaĵo"
-
-#~ msgid "No items available"
-#~ msgstr "Neniu programo disponebla"
-
-#~ msgid "Sorry, no match for searched text."
-#~ msgstr "Pardonon, nenia serĉrezulto por la teksto."
-
-#~ msgid "Appfinder"
-#~ msgstr "Apserĉilo"
+#: data/org.xfce.xfce4-appfinder.appdata.xml.in:13
+msgid ""
+"The application finder is a tool to find and launch installed applications "
+"on your system and quickly execute commands. It can also be used to quickly "
+"add launchers to the Xfce Panel by dragging an item from the view and drop "
+"it on the panel."
+msgstr "La aplikaĵo-serĉilo estas ilo por trovi kaj lanĉi instalitajn aplikaĵojn en via sistemo kaj rapide plenumi komandojn. Ĝi ankaŭ povas esti uzata por rapide aldoni lanĉilojn al la Xfce-panelo, trenante eron el la vido kaj demetante ĝin sur la panelon."
